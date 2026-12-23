@@ -1,5 +1,5 @@
 def add(a, b):
-    return a + b + 20
+    return a + b
 
 def add_three(a, b, c):
     return a + b + c
